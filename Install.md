@@ -67,7 +67,7 @@ The following procedure describes how to build Kochmorse from its sources under 
 
 Kochmorse depends on the Qt5 library for the graphical user interface and cmake for the build process. You will need to install these libraries and tools including their development packages. Under Ubunut, this can be done my calling
 
-    sudo apt-get install build-essential cmake qtbase5-dev qtmultimedia5-dev 
+    sudo apt-get install build-essential cmake qtbase5-dev qtmultimedia5-dev libqt5multimedia5-plugins
 
 Now, you are ready to build Kochmorse. First unpack the downloaded archive with
 
