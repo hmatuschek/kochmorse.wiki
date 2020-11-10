@@ -38,25 +38,8 @@ to add the repository. Finally, install KochMorse by calling
 
 ## OpenSuSE
 
-Under openSuSE Leap 15.0, execute the following line on a command line
-
-    zypper addrepo --check --name "Koch Morse"  \
-      http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/openSUSE_Leap_15.0/ \
-      kochmorse
-
-under openSuSE Leap 42.3, execute 
-
-    zypper addrepo --check --name "Koch Morse"  \
-      http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/openSUSE_Leap_42.3/ \
-      kochmorse
-
-and under openSuSE Tumbleweed, execute 
-
-    zypper addrepo --check --name "Koch Morse"  \
-      http://download.opensuse.org/repositories/home:/hannesmatuschek:/KochMorse/openSUSE_Tumbleweed/ \
-      kochmorse
-
-Then, install KochMorse by executing
+Under openSuSE Tumbleweed, Leap 15.2 and Leap 15.3, KochMorse is part of the official package repositories. To install KochMorse simply
+execute
 
     zypper install kochmorse
 
