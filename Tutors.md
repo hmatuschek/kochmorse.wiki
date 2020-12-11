@@ -80,7 +80,7 @@ used words. To practice reading complete words rather than single characters I
 implemented the *Generated Text Tutor*. As its name suggests, this tutor allows 
 for generating different texts randomly specified by a [set of rules](TextGen). 
 There are several pre-defined rule sets for practicing to read QSOs, Q-codes 
-and words, and call signs. There is also the possibility to sand a text file or to 
+and words, and call signs. There is also the possibility to send a text file or to 
 send a text generated from your own set of rules. 
 
 
